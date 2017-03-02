@@ -1,7 +1,7 @@
 My plan for not being a sadboy, shaking and drooling in a void of pimento :cheese:
 
 #Relevant analysis ideas
-- Twitter sentiment analysis 
+- Sentiment/GIS analysis using twitter API: where are the :frog: and :milk_glass: ppl hiding? 
 
 #Relevant meetups and people 
  
